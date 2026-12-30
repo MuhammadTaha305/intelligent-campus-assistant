@@ -1,0 +1,42 @@
+{
+  "campus_name": "Smart University Campus",
+  "assignment_1_locations": 41,
+  "assignment_1_directed_connections": 177,
+  "academic_core_locations": [
+    "Lecture Hall A",
+    "Lecture Hall B",
+    "Auditorium",
+    "Central Plaza",
+    "Engineering Block",
+    "CS Department",
+    "AI Lab",
+    "Robotics Lab",
+    "Digital Learning Center",
+    "Innovation Hub"
+  ],
+  "intervention_resources": {
+    "route_advisory": "Uses Assignment 1 legal routes through Central Plaza and Digital Learning Center.",
+    "deploy_shuttle": "Dispatches a vehicle from Shuttle Depot to the academic core.",
+    "reassign_room": "Requests a feasible alternative teaching space from the Assignment 2 scheduler."
+  },
+  "known_route_examples": {
+    "primary_to_innovation_hub": [
+      "Main Gate",
+      "Visitor Parking",
+      "Administration Building",
+      "Central Plaza",
+      "Digital Learning Center",
+      "Innovation Hub"
+    ],
+    "alternate_to_innovation_hub": [
+      "Main Gate",
+      "Bus Terminal",
+      "Administration Building",
+      "Auditorium",
+      "Student Center",
+      "Cafeteria",
+      "Solar Garden",
+      "Innovation Hub"
+    ]
+  }
+}

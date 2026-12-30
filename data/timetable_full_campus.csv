@@ -1,0 +1,40 @@
+session,course,kind,cohorts,day,period,time,room,campus_location,instructor,size
+CS-101-L1,CS-101,lecture,CS1A+CS1B,Mon,P1,08:30-09:50,Lecture Hall A,Lecture Hall A,Dr. Ayesha Siddiqui,62
+CS-101-L2,CS-101,lecture,CS1A+CS1B,Thu,P1,08:30-09:50,Lecture Hall A,Lecture Hall A,Dr. Ayesha Siddiqui,62
+CS-101-B1-CS1A,CS-101,lab,CS1A,Fri,P4,14:00-15:20,CS Software Lab C-105,CS Department,Dr. Ayesha Siddiqui,32
+CS-101-B1-CS1B,CS-101,lab,CS1B,Wed,P4,14:00-15:20,CS Software Lab C-105,CS Department,Dr. Ayesha Siddiqui,30
+CS-220-L1,CS-220,lecture,CS3A,Thu,P1,08:30-09:50,Lecture Hall B,Lecture Hall B,Dr. Hina Raza,28
+CS-220-L2,CS-220,lecture,CS3A,Mon,P1,08:30-09:50,Lecture Hall B,Lecture Hall B,Dr. Hina Raza,28
+CS-220-B1-CS3A,CS-220,lab,CS3A,Fri,P5,15:25-16:45,CS Software Lab C-105,CS Department,Dr. Ayesha Siddiqui,28
+CS-370-L1,CS-370,lecture,CS3A+AI2A,Thu,P3,11:20-12:40,Auditorium,Auditorium,Dr. Bilal Ahmed,52
+CS-370-L2,CS-370,lecture,CS3A+AI2A,Wed,P4,14:00-15:20,Lecture Hall B,Lecture Hall B,Dr. Bilal Ahmed,52
+CS-370-B1-CS3A,CS-370,lab,CS3A,Fri,P4,14:00-15:20,AI Lab,AI Lab,Dr. Bilal Ahmed,28
+CS-370-B1-AI2A,CS-370,lab,AI2A,Fri,P2,09:55-11:15,AI Lab,AI Lab,Dr. Bilal Ahmed,24
+AI-210-L1,AI-210,lecture,AI2A,Mon,P3,11:20-12:40,Lecture Hall A,Lecture Hall A,Dr. Bilal Ahmed,24
+AI-210-L2,AI-210,lecture,AI2A,Fri,P1,08:30-09:50,Lecture Hall B,Lecture Hall B,Dr. Bilal Ahmed,24
+AI-210-B1-AI2A,AI-210,lab,AI2A,Thu,P5,15:25-16:45,AI Lab,AI Lab,Dr. Bilal Ahmed,24
+RB-240-L1,RB-240,lecture,EE2A+AI2A,Thu,P1,08:30-09:50,Auditorium,Auditorium,Dr. Kamran Tariq,50
+RB-240-L2,RB-240,lecture,EE2A+AI2A,Mon,P1,08:30-09:50,Auditorium,Auditorium,Dr. Kamran Tariq,50
+RB-240-B1-EE2A,RB-240,lab,EE2A,Fri,P2,09:55-11:15,Robotics Lab,Robotics Lab,Dr. Kamran Tariq,26
+RB-240-B1-AI2A,RB-240,lab,AI2A,Fri,P5,15:25-16:45,Robotics Lab,Robotics Lab,Dr. Kamran Tariq,24
+EE-201-L1,EE-201,lecture,EE2A,Mon,P5,15:25-16:45,Auditorium,Auditorium,Dr. Nadia Farooq,26
+EE-201-L2,EE-201,lecture,EE2A,Tue,P5,15:25-16:45,Auditorium,Auditorium,Dr. Nadia Farooq,26
+EE-201-B1-EE2A,EE-201,lab,EE2A,Fri,P4,14:00-15:20,Physics Lab,Physics Lab,Dr. Kamran Tariq,26
+PH-101-L1,PH-101,lecture,CS1A+EE2A,Mon,P3,11:20-12:40,Auditorium,Auditorium,Dr. Owais Khan,58
+PH-101-L2,PH-101,lecture,CS1A+EE2A,Wed,P4,14:00-15:20,Lecture Hall A,Lecture Hall A,Dr. Owais Khan,58
+PH-101-B1-CS1A,PH-101,lab,CS1A,Fri,P2,09:55-11:15,Physics Lab,Physics Lab,Dr. Owais Khan,32
+PH-101-B1-EE2A,PH-101,lab,EE2A,Fri,P5,15:25-16:45,Physics Lab,Physics Lab,Dr. Owais Khan,26
+CH-101-L1,CH-101,lecture,CS1B,Thu,P3,11:20-12:40,CS C-201,CS Department,Dr. Rabia Aslam,30
+CH-101-L2,CH-101,lecture,CS1B,Tue,P1,08:30-09:50,CS C-201,CS Department,Dr. Rabia Aslam,30
+CH-101-B1-CS1B,CH-101,lab,CS1B,Fri,P2,09:55-11:15,Chemistry Lab,Chemistry Lab,Dr. Rabia Aslam,30
+MT-102-L1,MT-102,lecture,CS1A+CS1B+AI2A,Thu,P2,09:55-11:15,Lecture Hall A,Lecture Hall A,Dr. Sana Javed,86
+MT-102-L2,MT-102,lecture,CS1A+CS1B+AI2A,Mon,P2,09:55-11:15,Lecture Hall A,Lecture Hall A,Dr. Sana Javed,86
+HU-105-L1,HU-105,lecture,CS1A+CS1B,Fri,P1,08:30-09:50,Lecture Hall A,Lecture Hall A,Mr. Talha Iqbal,62
+HU-105-L2,HU-105,lecture,CS1A+CS1B,Thu,P4,14:00-15:20,Auditorium,Auditorium,Mr. Talha Iqbal,62
+HU-210-L1,HU-210,lecture,CS3A+EE2A,Thu,P2,09:55-11:15,Lecture Hall B,Lecture Hall B,Mr. Talha Iqbal,54
+HU-210-L2,HU-210,lecture,CS3A+EE2A,Mon,P2,09:55-11:15,Lecture Hall B,Lecture Hall B,Mr. Talha Iqbal,54
+BA-110-L1,BA-110,lecture,BBA1A,Fri,P1,08:30-09:50,Humanities H-102,Humanities Block,Dr. Usman Sheikh,38
+BA-110-L2,BA-110,lecture,BBA1A,Mon,P2,09:55-11:15,Engineering E-101,Engineering Block,Dr. Usman Sheikh,38
+BA-215-L1,BA-215,lecture,BBA1A,Thu,P2,09:55-11:15,Auditorium,Auditorium,Dr. Hina Raza,38
+BA-215-L2,BA-215,lecture,BBA1A,Wed,P4,14:00-15:20,Engineering E-101,Engineering Block,Dr. Hina Raza,38
+BA-215-B1-BBA1A,BA-215,lab,BBA1A,Fri,P2,09:55-11:15,CS Software Lab C-105,CS Department,Dr. Usman Sheikh,38
